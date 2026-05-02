@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hand-gesture-mouse"
+version = "0.1.0"
+description = "Control the mouse with a webcam and hand gestures."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "opencv-python>=4.13.0",
+  "mediapipe>=0.10.35",
+  "pyautogui>=0.9.54",
+  "pynput>=1.7.7",
+  "numpy>=2.0"
+]
+
+[project.scripts]
+hand-gesture-mouse = "gesture_mouse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
